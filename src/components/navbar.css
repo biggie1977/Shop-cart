@@ -5,12 +5,16 @@
   display: flex;
   justify-content: flex-end;
   align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
 }
 
 .links {
   margin-right: 50px;
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
 }
 
 .links a {
@@ -18,4 +22,57 @@
   color: white;
   margin-left: 20px;
   font-size: 25px;
+  transition: 0.3s ease;
+}
+
+.links a:hover {
+  color: #f0a500;
+}
+
+/* Tablet (768px to 1024px) */
+@media (max-width: 1024px) {
+  .navbar {
+    height: 70px;
+  }
+
+  .links {
+    margin-right: 30px;
+  }
+
+  .links a {
+    margin-left: 15px;
+    font-size: 20px;
+  }
+}
+
+/* Mobile (below 768px) */
+@media (max-width: 768px) {
+  .navbar {
+    height: 60px;
+  }
+
+  .links {
+    margin-right: 15px;
+  }
+
+  .links a {
+    margin-left: 10px;
+    font-size: 16px;
+  }
+}
+
+/* Small Mobile (below 480px) */
+@media (max-width: 480px) {
+  .navbar {
+    height: 50px;
+  }
+
+  .links {
+    margin-right: 10px;
+  }
+
+  .links a {
+    margin-left: 8px;
+    font-size: 14px;
+  }
 }

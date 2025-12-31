@@ -2,13 +2,17 @@
   margin-top: 100px;
   text-align: center;
   font-size: 40px;
+  padding: 0 20px;
 }
+
 .products {
   width: 100%;
   height: auto;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   place-items: center;
+  gap: 20px;
+  padding: 20px;
 }
 
 .product {
@@ -20,10 +24,13 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  background-color: #f9f9f9;
 }
 
 .product img {
   width: 400px;
+  max-width: 90%;
+  height: auto;
 }
 
 .product .description {
@@ -33,6 +40,8 @@
 .product:hover {
   transition: 0.3s ease-in;
   cursor: pointer;
+  transform: translateY(-5px);
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
 }
 
 .addToCartBttn {
@@ -44,10 +53,105 @@
   padding-top: 5px;
   padding-bottom: 5px;
   border-radius: 15px;
+  font-size: 14px;
 }
 
 .addToCartBttn:hover {
   background-color: rgb(19, 19, 19);
   color: white;
   cursor: pointer;
+}
+
+/* Tablet (768px to 1024px) */
+@media (max-width: 1024px) {
+  .shopTitle {
+    margin-top: 80px;
+    font-size: 32px;
+  }
+
+  .products {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .product {
+    width: 250px;
+    height: 300px;
+    margin: 50px;
+  }
+
+  .product img {
+    width: 250px;
+  }
+}
+
+/* Mobile (below 768px) */
+@media (max-width: 768px) {
+  .shopTitle {
+    margin-top: 60px;
+    font-size: 24px;
+  }
+
+  .products {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .product {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin: 30px auto;
+    padding: 20px;
+  }
+
+  .product img {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .product .description {
+    font-size: 14px;
+  }
+
+  .addToCartBttn {
+    font-size: 12px;
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+}
+
+/* Small Mobile (below 480px) */
+@media (max-width: 480px) {
+  .shopTitle {
+    margin-top: 40px;
+    font-size: 20px;
+  }
+
+  .products {
+    padding: 8px;
+    gap: 8px;
+  }
+
+  .product {
+    width: 95%;
+    max-width: 320px;
+    margin: 15px auto;
+    padding: 15px;
+  }
+
+  .product img {
+    max-width: 250px;
+  }
+
+  .product .description {
+    font-size: 12px;
+  }
+
+  .addToCartBttn {
+    font-size: 11px;
+    min-width: 80px;
+  }
 }
